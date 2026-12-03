@@ -308,12 +308,18 @@ function revealMostSelectedPlanet() {
         }
     }
 
-    if (window.goatcounter) {
+    if (window.goatcounter && window.goatcounter.count) {
         window.goatcounter.count({
-        path: 'quiz-completed',
-        title: 'Quiz Finished',
-        event: true,
-    });
+            path: "quiz-completed",
+            title: "Quiz Completed",
+            event: true,
+        });
+
+        window.goatcounter.count({
+            path: "quiz-result-" + maxPlanet,
+            title: "Planet Result: " + maxPlanet,
+            event: true,
+        });
     }
 
 
