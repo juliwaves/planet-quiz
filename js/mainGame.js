@@ -308,6 +308,15 @@ function revealMostSelectedPlanet() {
         }
     }
 
+    if (window.goatcounter) {
+        window.goatcounter.count({
+        path: 'quiz-completed',
+        title: 'Personality Quiz Finished',
+        event: true,
+    });
+    }
+
+
     const storyImage = document.getElementById("story-image");
     const text = document.getElementById("story-text");
     const imageContainer = document.querySelector(".image-container");
