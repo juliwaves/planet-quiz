@@ -311,7 +311,7 @@ function revealMostSelectedPlanet() {
     if (window.goatcounter) {
         window.goatcounter.count({
         path: 'quiz-completed',
-        title: 'Personality Quiz Finished',
+        title: 'Quiz Finished',
         event: true,
     });
     }
