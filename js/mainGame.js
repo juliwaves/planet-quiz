@@ -343,7 +343,7 @@ function revealMostSelectedPlanet() {
 
     const description = document.createElement("p");
     description.className = "end-description";
-    description.innerHTML = 'made for the 2026 <a href="https://magicalingaming.org" target="_blank">magical</a> medium zine, by juliwaves';
+    description.innerHTML = 'made for the 2026 <a href="https://magicalingaming.org" target="_blank">magical</a> medium <a href="https://docs.google.com/presentation/d/1rggXqe9RJb4mXAW2MCtG2Lzi1Gbrx_ndwDDrfHS9HVM/" target="_blank">zine</a>, by juliwaves';
 
     storyImage.style.display = "none";
     choicesContainer.style.display = "none";
